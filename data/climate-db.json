@@ -1,0 +1,759 @@
+{
+  "sensors": [
+    {
+      "id": "NODE-MH-01",
+      "name": "Wardha Cotton Field Alpha",
+      "district": "Wardha",
+      "state": "Maharashtra",
+      "crop": "Bt Cotton",
+      "lat": 20.7453,
+      "lon": 78.6022,
+      "status": "Warning",
+      "batteryPct": 91,
+      "signalDbm": -74,
+      "lastUpdated": "2026-12-04T14:36:17.733Z",
+      "current": {
+        "timestamp": "2026-12-04T14:36:17.733Z",
+        "soilMoisturePct": 21.1,
+        "temperatureC": 37.4,
+        "humidityPct": 36.8,
+        "solarWm2": 768,
+        "rainfallMm": 0.4
+      },
+      "history": [
+        {
+          "timestamp": "2026-12-04T09:06:17.733Z",
+          "soilMoisturePct": 19.8,
+          "temperatureC": 37.8,
+          "humidityPct": 36,
+          "solarWm2": 790,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T09:36:17.733Z",
+          "soilMoisturePct": 20.5,
+          "temperatureC": 38.7,
+          "humidityPct": 34.2,
+          "solarWm2": 840,
+          "rainfallMm": 0.4
+        },
+        {
+          "timestamp": "2026-12-04T10:06:17.733Z",
+          "soilMoisturePct": 21,
+          "temperatureC": 39.4,
+          "humidityPct": 32.9,
+          "solarWm2": 875,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T10:36:17.733Z",
+          "soilMoisturePct": 21.3,
+          "temperatureC": 39.6,
+          "humidityPct": 32.5,
+          "solarWm2": 885,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T11:06:17.733Z",
+          "soilMoisturePct": 21.2,
+          "temperatureC": 39.3,
+          "humidityPct": 33.2,
+          "solarWm2": 867,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T11:36:17.733Z",
+          "soilMoisturePct": 20.9,
+          "temperatureC": 38.5,
+          "humidityPct": 34.7,
+          "solarWm2": 826,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T12:06:17.733Z",
+          "soilMoisturePct": 20.5,
+          "temperatureC": 37.5,
+          "humidityPct": 36.6,
+          "solarWm2": 775,
+          "rainfallMm": 0.4
+        },
+        {
+          "timestamp": "2026-12-04T12:36:17.733Z",
+          "soilMoisturePct": 20.1,
+          "temperatureC": 36.6,
+          "humidityPct": 38.3,
+          "solarWm2": 728,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T13:06:17.733Z",
+          "soilMoisturePct": 19.9,
+          "temperatureC": 36.1,
+          "humidityPct": 39.3,
+          "solarWm2": 700,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T13:36:17.733Z",
+          "soilMoisturePct": 20,
+          "temperatureC": 36.1,
+          "humidityPct": 39.4,
+          "solarWm2": 698,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T14:06:17.733Z",
+          "soilMoisturePct": 20.5,
+          "temperatureC": 36.5,
+          "humidityPct": 38.5,
+          "solarWm2": 723,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T14:36:17.733Z",
+          "soilMoisturePct": 21.1,
+          "temperatureC": 37.4,
+          "humidityPct": 36.8,
+          "solarWm2": 768,
+          "rainfallMm": 0.4
+        }
+      ]
+    },
+    {
+      "id": "NODE-RJ-02",
+      "name": "Sikar Arid Millet Station",
+      "district": "Sikar",
+      "state": "Rajasthan",
+      "crop": "Pearl Millet (Bajra)",
+      "lat": 27.6094,
+      "lon": 75.1399,
+      "status": "Critical",
+      "batteryPct": 86,
+      "signalDbm": -81,
+      "lastUpdated": "2026-12-04T14:36:17.733Z",
+      "current": {
+        "timestamp": "2026-12-04T14:36:17.734Z",
+        "soilMoisturePct": 15.5,
+        "temperatureC": 40.8,
+        "humidityPct": 24.8,
+        "solarWm2": 843,
+        "rainfallMm": 0.4
+      },
+      "history": [
+        {
+          "timestamp": "2026-12-04T09:06:17.734Z",
+          "soilMoisturePct": 14.2,
+          "temperatureC": 41.2,
+          "humidityPct": 24,
+          "solarWm2": 865,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T09:36:17.734Z",
+          "soilMoisturePct": 14.9,
+          "temperatureC": 42.1,
+          "humidityPct": 22.2,
+          "solarWm2": 915,
+          "rainfallMm": 0.4
+        },
+        {
+          "timestamp": "2026-12-04T10:06:17.734Z",
+          "soilMoisturePct": 15.4,
+          "temperatureC": 42.8,
+          "humidityPct": 20.9,
+          "solarWm2": 950,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T10:36:17.734Z",
+          "soilMoisturePct": 15.7,
+          "temperatureC": 43,
+          "humidityPct": 20.5,
+          "solarWm2": 960,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T11:06:17.734Z",
+          "soilMoisturePct": 15.6,
+          "temperatureC": 42.7,
+          "humidityPct": 21.2,
+          "solarWm2": 942,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T11:36:17.734Z",
+          "soilMoisturePct": 15.3,
+          "temperatureC": 41.9,
+          "humidityPct": 22.7,
+          "solarWm2": 901,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T12:06:17.734Z",
+          "soilMoisturePct": 14.9,
+          "temperatureC": 40.9,
+          "humidityPct": 24.6,
+          "solarWm2": 850,
+          "rainfallMm": 0.4
+        },
+        {
+          "timestamp": "2026-12-04T12:36:17.734Z",
+          "soilMoisturePct": 14.5,
+          "temperatureC": 40,
+          "humidityPct": 26.3,
+          "solarWm2": 803,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T13:06:17.734Z",
+          "soilMoisturePct": 14.3,
+          "temperatureC": 39.5,
+          "humidityPct": 27.3,
+          "solarWm2": 775,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T13:36:17.734Z",
+          "soilMoisturePct": 14.4,
+          "temperatureC": 39.5,
+          "humidityPct": 27.4,
+          "solarWm2": 773,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T14:06:17.734Z",
+          "soilMoisturePct": 14.9,
+          "temperatureC": 39.9,
+          "humidityPct": 26.5,
+          "solarWm2": 798,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T14:36:17.734Z",
+          "soilMoisturePct": 15.5,
+          "temperatureC": 40.8,
+          "humidityPct": 24.8,
+          "solarWm2": 843,
+          "rainfallMm": 0.4
+        }
+      ]
+    },
+    {
+      "id": "NODE-PB-03",
+      "name": "Ludhiana Canal Irrigated Plot",
+      "district": "Ludhiana",
+      "state": "Punjab",
+      "crop": "Wheat / Paddy Rotation",
+      "lat": 30.901,
+      "lon": 75.8573,
+      "status": "Nominal",
+      "batteryPct": 95,
+      "signalDbm": -68,
+      "lastUpdated": "2026-12-04T14:36:17.733Z",
+      "current": {
+        "timestamp": "2026-12-04T14:36:17.734Z",
+        "soilMoisturePct": 35.9,
+        "temperatureC": 28,
+        "humidityPct": 54.8,
+        "solarWm2": 588,
+        "rainfallMm": 1.6
+      },
+      "history": [
+        {
+          "timestamp": "2026-12-04T09:06:17.734Z",
+          "soilMoisturePct": 34.6,
+          "temperatureC": 28.4,
+          "humidityPct": 54,
+          "solarWm2": 610,
+          "rainfallMm": 1.2
+        },
+        {
+          "timestamp": "2026-12-04T09:36:17.734Z",
+          "soilMoisturePct": 35.3,
+          "temperatureC": 29.3,
+          "humidityPct": 52.2,
+          "solarWm2": 660,
+          "rainfallMm": 1.6
+        },
+        {
+          "timestamp": "2026-12-04T10:06:17.734Z",
+          "soilMoisturePct": 35.8,
+          "temperatureC": 30,
+          "humidityPct": 50.9,
+          "solarWm2": 695,
+          "rainfallMm": 1.2
+        },
+        {
+          "timestamp": "2026-12-04T10:36:17.734Z",
+          "soilMoisturePct": 36.1,
+          "temperatureC": 30.2,
+          "humidityPct": 50.5,
+          "solarWm2": 705,
+          "rainfallMm": 1.2
+        },
+        {
+          "timestamp": "2026-12-04T11:06:17.734Z",
+          "soilMoisturePct": 36,
+          "temperatureC": 29.9,
+          "humidityPct": 51.2,
+          "solarWm2": 687,
+          "rainfallMm": 1.2
+        },
+        {
+          "timestamp": "2026-12-04T11:36:17.734Z",
+          "soilMoisturePct": 35.7,
+          "temperatureC": 29.1,
+          "humidityPct": 52.7,
+          "solarWm2": 646,
+          "rainfallMm": 1.2
+        },
+        {
+          "timestamp": "2026-12-04T12:06:17.734Z",
+          "soilMoisturePct": 35.3,
+          "temperatureC": 28.1,
+          "humidityPct": 54.6,
+          "solarWm2": 595,
+          "rainfallMm": 1.6
+        },
+        {
+          "timestamp": "2026-12-04T12:36:17.734Z",
+          "soilMoisturePct": 34.9,
+          "temperatureC": 27.2,
+          "humidityPct": 56.3,
+          "solarWm2": 548,
+          "rainfallMm": 1.2
+        },
+        {
+          "timestamp": "2026-12-04T13:06:17.734Z",
+          "soilMoisturePct": 34.7,
+          "temperatureC": 26.7,
+          "humidityPct": 57.3,
+          "solarWm2": 520,
+          "rainfallMm": 1.2
+        },
+        {
+          "timestamp": "2026-12-04T13:36:17.734Z",
+          "soilMoisturePct": 34.8,
+          "temperatureC": 26.7,
+          "humidityPct": 57.4,
+          "solarWm2": 518,
+          "rainfallMm": 1.2
+        },
+        {
+          "timestamp": "2026-12-04T14:06:17.734Z",
+          "soilMoisturePct": 35.3,
+          "temperatureC": 27.1,
+          "humidityPct": 56.5,
+          "solarWm2": 543,
+          "rainfallMm": 1.2
+        },
+        {
+          "timestamp": "2026-12-04T14:36:17.734Z",
+          "soilMoisturePct": 35.9,
+          "temperatureC": 28,
+          "humidityPct": 54.8,
+          "solarWm2": 588,
+          "rainfallMm": 1.6
+        }
+      ]
+    },
+    {
+      "id": "NODE-KA-04",
+      "name": "Kolar Dryland Ragi Node",
+      "district": "Kolar",
+      "state": "Karnataka",
+      "crop": "Finger Millet (Ragi)",
+      "lat": 13.1362,
+      "lon": 78.1291,
+      "status": "Watch",
+      "batteryPct": 89,
+      "signalDbm": -76,
+      "lastUpdated": "2026-12-04T14:36:17.733Z",
+      "current": {
+        "timestamp": "2026-12-04T14:36:17.734Z",
+        "soilMoisturePct": 26.2,
+        "temperatureC": 31.2,
+        "humidityPct": 48.8,
+        "solarWm2": 698,
+        "rainfallMm": 0.8
+      },
+      "history": [
+        {
+          "timestamp": "2026-12-04T09:06:17.734Z",
+          "soilMoisturePct": 24.9,
+          "temperatureC": 31.6,
+          "humidityPct": 48,
+          "solarWm2": 720,
+          "rainfallMm": 0.4
+        },
+        {
+          "timestamp": "2026-12-04T09:36:17.734Z",
+          "soilMoisturePct": 25.6,
+          "temperatureC": 32.5,
+          "humidityPct": 46.2,
+          "solarWm2": 770,
+          "rainfallMm": 0.8
+        },
+        {
+          "timestamp": "2026-12-04T10:06:17.734Z",
+          "soilMoisturePct": 26.1,
+          "temperatureC": 33.2,
+          "humidityPct": 44.9,
+          "solarWm2": 805,
+          "rainfallMm": 0.4
+        },
+        {
+          "timestamp": "2026-12-04T10:36:17.734Z",
+          "soilMoisturePct": 26.4,
+          "temperatureC": 33.4,
+          "humidityPct": 44.5,
+          "solarWm2": 815,
+          "rainfallMm": 0.4
+        },
+        {
+          "timestamp": "2026-12-04T11:06:17.734Z",
+          "soilMoisturePct": 26.3,
+          "temperatureC": 33.1,
+          "humidityPct": 45.2,
+          "solarWm2": 797,
+          "rainfallMm": 0.4
+        },
+        {
+          "timestamp": "2026-12-04T11:36:17.734Z",
+          "soilMoisturePct": 26,
+          "temperatureC": 32.3,
+          "humidityPct": 46.7,
+          "solarWm2": 756,
+          "rainfallMm": 0.4
+        },
+        {
+          "timestamp": "2026-12-04T12:06:17.734Z",
+          "soilMoisturePct": 25.6,
+          "temperatureC": 31.3,
+          "humidityPct": 48.6,
+          "solarWm2": 705,
+          "rainfallMm": 0.8
+        },
+        {
+          "timestamp": "2026-12-04T12:36:17.734Z",
+          "soilMoisturePct": 25.2,
+          "temperatureC": 30.4,
+          "humidityPct": 50.3,
+          "solarWm2": 658,
+          "rainfallMm": 0.4
+        },
+        {
+          "timestamp": "2026-12-04T13:06:17.734Z",
+          "soilMoisturePct": 25,
+          "temperatureC": 29.9,
+          "humidityPct": 51.3,
+          "solarWm2": 630,
+          "rainfallMm": 0.4
+        },
+        {
+          "timestamp": "2026-12-04T13:36:17.734Z",
+          "soilMoisturePct": 25.1,
+          "temperatureC": 29.9,
+          "humidityPct": 51.4,
+          "solarWm2": 628,
+          "rainfallMm": 0.4
+        },
+        {
+          "timestamp": "2026-12-04T14:06:17.734Z",
+          "soilMoisturePct": 25.6,
+          "temperatureC": 30.3,
+          "humidityPct": 50.5,
+          "solarWm2": 653,
+          "rainfallMm": 0.4
+        },
+        {
+          "timestamp": "2026-12-04T14:36:17.734Z",
+          "soilMoisturePct": 26.2,
+          "temperatureC": 31.2,
+          "humidityPct": 48.8,
+          "solarWm2": 698,
+          "rainfallMm": 0.8
+        }
+      ]
+    },
+    {
+      "id": "NODE-OD-05",
+      "name": "Cuttack Mahanadi Delta Node",
+      "district": "Cuttack",
+      "state": "Odisha",
+      "crop": "Kharif Paddy",
+      "lat": 20.4625,
+      "lon": 85.883,
+      "status": "Nominal",
+      "batteryPct": 93,
+      "signalDbm": -72,
+      "lastUpdated": "2026-12-04T14:36:17.733Z",
+      "current": {
+        "timestamp": "2026-12-04T14:36:17.734Z",
+        "soilMoisturePct": 44.5,
+        "temperatureC": 30.5,
+        "humidityPct": 72.8,
+        "solarWm2": 518,
+        "rainfallMm": 6.8
+      },
+      "history": [
+        {
+          "timestamp": "2026-12-04T09:06:17.734Z",
+          "soilMoisturePct": 43.1,
+          "temperatureC": 30.9,
+          "humidityPct": 72,
+          "solarWm2": 540,
+          "rainfallMm": 6.4
+        },
+        {
+          "timestamp": "2026-12-04T09:36:17.734Z",
+          "soilMoisturePct": 43.9,
+          "temperatureC": 31.8,
+          "humidityPct": 70.2,
+          "solarWm2": 590,
+          "rainfallMm": 6.8
+        },
+        {
+          "timestamp": "2026-12-04T10:06:17.734Z",
+          "soilMoisturePct": 44.4,
+          "temperatureC": 32.5,
+          "humidityPct": 68.9,
+          "solarWm2": 625,
+          "rainfallMm": 6.4
+        },
+        {
+          "timestamp": "2026-12-04T10:36:17.734Z",
+          "soilMoisturePct": 44.7,
+          "temperatureC": 32.7,
+          "humidityPct": 68.5,
+          "solarWm2": 635,
+          "rainfallMm": 6.4
+        },
+        {
+          "timestamp": "2026-12-04T11:06:17.734Z",
+          "soilMoisturePct": 44.6,
+          "temperatureC": 32.4,
+          "humidityPct": 69.2,
+          "solarWm2": 617,
+          "rainfallMm": 6.4
+        },
+        {
+          "timestamp": "2026-12-04T11:36:17.734Z",
+          "soilMoisturePct": 44.3,
+          "temperatureC": 31.6,
+          "humidityPct": 70.7,
+          "solarWm2": 576,
+          "rainfallMm": 6.4
+        },
+        {
+          "timestamp": "2026-12-04T12:06:17.734Z",
+          "soilMoisturePct": 43.9,
+          "temperatureC": 30.6,
+          "humidityPct": 72.6,
+          "solarWm2": 525,
+          "rainfallMm": 6.8
+        },
+        {
+          "timestamp": "2026-12-04T12:36:17.734Z",
+          "soilMoisturePct": 43.5,
+          "temperatureC": 29.7,
+          "humidityPct": 74.3,
+          "solarWm2": 478,
+          "rainfallMm": 6.4
+        },
+        {
+          "timestamp": "2026-12-04T13:06:17.734Z",
+          "soilMoisturePct": 43.3,
+          "temperatureC": 29.2,
+          "humidityPct": 75.3,
+          "solarWm2": 450,
+          "rainfallMm": 6.4
+        },
+        {
+          "timestamp": "2026-12-04T13:36:17.734Z",
+          "soilMoisturePct": 43.4,
+          "temperatureC": 29.2,
+          "humidityPct": 75.4,
+          "solarWm2": 448,
+          "rainfallMm": 6.4
+        },
+        {
+          "timestamp": "2026-12-04T14:06:17.734Z",
+          "soilMoisturePct": 43.9,
+          "temperatureC": 29.6,
+          "humidityPct": 74.5,
+          "solarWm2": 473,
+          "rainfallMm": 6.4
+        },
+        {
+          "timestamp": "2026-12-04T14:36:17.734Z",
+          "soilMoisturePct": 44.5,
+          "temperatureC": 30.5,
+          "humidityPct": 72.8,
+          "solarWm2": 518,
+          "rainfallMm": 6.8
+        }
+      ]
+    },
+    {
+      "id": "NODE-BR-06",
+      "name": "Nalanda Maize & Pulse Sensor",
+      "district": "Nalanda",
+      "state": "Bihar",
+      "crop": "Maize & Lentil",
+      "lat": 25.1357,
+      "lon": 85.4437,
+      "status": "Watch",
+      "batteryPct": 84,
+      "signalDbm": -79,
+      "lastUpdated": "2026-12-04T14:36:17.733Z",
+      "current": {
+        "timestamp": "2026-12-04T14:36:17.734Z",
+        "soilMoisturePct": 28.8,
+        "temperatureC": 33,
+        "humidityPct": 51.8,
+        "solarWm2": 663,
+        "rainfallMm": 0.4
+      },
+      "history": [
+        {
+          "timestamp": "2026-12-04T09:06:17.734Z",
+          "soilMoisturePct": 27.5,
+          "temperatureC": 33.4,
+          "humidityPct": 51,
+          "solarWm2": 685,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T09:36:17.734Z",
+          "soilMoisturePct": 28.2,
+          "temperatureC": 34.3,
+          "humidityPct": 49.2,
+          "solarWm2": 735,
+          "rainfallMm": 0.4
+        },
+        {
+          "timestamp": "2026-12-04T10:06:17.734Z",
+          "soilMoisturePct": 28.7,
+          "temperatureC": 35,
+          "humidityPct": 47.9,
+          "solarWm2": 770,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T10:36:17.734Z",
+          "soilMoisturePct": 29,
+          "temperatureC": 35.2,
+          "humidityPct": 47.5,
+          "solarWm2": 780,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T11:06:17.734Z",
+          "soilMoisturePct": 28.9,
+          "temperatureC": 34.9,
+          "humidityPct": 48.2,
+          "solarWm2": 762,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T11:36:17.734Z",
+          "soilMoisturePct": 28.6,
+          "temperatureC": 34.1,
+          "humidityPct": 49.7,
+          "solarWm2": 721,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T12:06:17.734Z",
+          "soilMoisturePct": 28.2,
+          "temperatureC": 33.1,
+          "humidityPct": 51.6,
+          "solarWm2": 670,
+          "rainfallMm": 0.4
+        },
+        {
+          "timestamp": "2026-12-04T12:36:17.734Z",
+          "soilMoisturePct": 27.8,
+          "temperatureC": 32.2,
+          "humidityPct": 53.3,
+          "solarWm2": 623,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T13:06:17.734Z",
+          "soilMoisturePct": 27.6,
+          "temperatureC": 31.7,
+          "humidityPct": 54.3,
+          "solarWm2": 595,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T13:36:17.734Z",
+          "soilMoisturePct": 27.7,
+          "temperatureC": 31.7,
+          "humidityPct": 54.4,
+          "solarWm2": 593,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T14:06:17.734Z",
+          "soilMoisturePct": 28.2,
+          "temperatureC": 32.1,
+          "humidityPct": 53.5,
+          "solarWm2": 618,
+          "rainfallMm": 0
+        },
+        {
+          "timestamp": "2026-12-04T14:36:17.734Z",
+          "soilMoisturePct": 28.8,
+          "temperatureC": 33,
+          "humidityPct": 51.8,
+          "solarWm2": 663,
+          "rainfallMm": 0.4
+        }
+      ]
+    }
+  ],
+  "alerts": [
+    {
+      "id": "ALT-1001",
+      "title": "Root-Zone Moisture Deficit in Arid Bajra Belt",
+      "regionName": "Sikar / Jaipur Arid Plains",
+      "state": "Rajasthan",
+      "severity": "Critical",
+      "category": "Soil Moisture",
+      "source": "IoT Telemetry",
+      "message": "Node NODE-RJ-02 reports root-zone moisture at 15.8% with ambient canopy temperature 41.2 °C under developing El Niño warming.",
+      "actionRecommended": "Trigger micro-drip life-saving irrigation between 05:00–07:30 IST and apply organic straw mulch to cut evaporation by 28%.",
+      "createdAt": "2026-12-04T13:54:17.734Z",
+      "acknowledged": false
+    },
+    {
+      "id": "ALT-1002",
+      "title": "Dry Spell Watch for Vidarbha Cotton & Soybean",
+      "regionName": "Pune / Vidarbha Belt",
+      "state": "Maharashtra",
+      "severity": "Warning",
+      "category": "Drought Risk",
+      "source": "IoT Telemetry",
+      "message": "Soil moisture in Wardha station dropped to 21.4% with zero measurable rainfall over 72 hours and rising evapotranspiration demand.",
+      "actionRecommended": "Defer top-dressing urea application until moisture recovers above 26%; open conservation furrows across slope contours.",
+      "createdAt": "2026-12-04T12:41:17.734Z",
+      "acknowledged": false
+    },
+    {
+      "id": "ALT-1003",
+      "title": "ENSO +0.85 °C Advisory for Kharif Sowing Calendar",
+      "regionName": "All-India Climate Grid",
+      "state": "Pan-India",
+      "severity": "Watch",
+      "category": "ENSO Advisory",
+      "source": "Open-Meteo Forecast",
+      "message": "Central Pacific Ocean Niño Index is trending upward (+0.85 °C). Rainfed districts should stage short-duration drought-tolerant seed varieties.",
+      "actionRecommended": "Students & Krishi Vigyan Kendras: monitor 7-day rainfall anomalies and promote contingency millets/pulses in rainfed talukas.",
+      "createdAt": "2026-12-04T10:36:17.734Z",
+      "acknowledged": false
+    }
+  ]
+}

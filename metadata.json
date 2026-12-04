@@ -1,0 +1,6 @@
+{
+  "name": "EL NIÑO AI",
+  "description": "Smart Climate Intelligence & Early Warning System — Understand Climate. Predict Risks. Protect Tomorrow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
